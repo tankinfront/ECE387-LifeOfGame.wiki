@@ -1,1 +1,0 @@
-### This is the wiki for my personal final project
